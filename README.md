@@ -82,14 +82,10 @@ Then open `stance_detection_pipeline.ipynb` and run cells in order.
   - `tfidf_cosine_similarity`
 - This is a strong starting point for interpretable experimentation, but not yet a full production-grade stance detector.
 
-## Suggested Next Steps
+## Future Steps
 
 - Add lexical and semantic features (n-gram overlap, polarity mismatch, negation, embeddings)
 - Handle class imbalance (class weights, sampling, focal losses, thresholding)
 - Add cross-validation and hyperparameter optimization
 - Track experiments and metrics by run
 - Export trained artifacts for reproducibility
-
-## License
-
-Add a license file if you plan to share or reuse this code publicly.
